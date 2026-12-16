@@ -33,6 +33,7 @@ I have created this repo for my leetcode journey. whenever i complete any proble
 | [0347-top-k-frequent-elements](https://github.com/Ujjwal-21-AI/Leetcode-Journey/tree/master/0347-top-k-frequent-elements) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/Ujjwal-21-AI/Leetcode-Journey/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Ujjwal-21-AI/Leetcode-Journey/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0455-assign-cookies](https://github.com/Ujjwal-21-AI/Leetcode-Journey/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/Ujjwal-21-AI/Leetcode-Journey/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/Ujjwal-21-AI/Leetcode-Journey/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/Ujjwal-21-AI/Leetcode-Journey/tree/master/0525-contiguous-array) |
@@ -116,6 +117,7 @@ I have created this repo for my leetcode journey. whenever i complete any proble
 | [0189-rotate-array](https://github.com/Ujjwal-21-AI/Leetcode-Journey/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Ujjwal-21-AI/Leetcode-Journey/tree/master/0283-move-zeroes) |
 | [0295-find-median-from-data-stream](https://github.com/Ujjwal-21-AI/Leetcode-Journey/tree/master/0295-find-median-from-data-stream) |
+| [0455-assign-cookies](https://github.com/Ujjwal-21-AI/Leetcode-Journey/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/Ujjwal-21-AI/Leetcode-Journey/tree/master/0876-middle-of-the-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Ujjwal-21-AI/Leetcode-Journey/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Greedy
@@ -123,6 +125,7 @@ I have created this repo for my leetcode journey. whenever i complete any proble
 | ------- |
 | [0011-container-with-most-water](https://github.com/Ujjwal-21-AI/Leetcode-Journey/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/Ujjwal-21-AI/Leetcode-Journey/tree/master/0055-jump-game) |
+| [0455-assign-cookies](https://github.com/Ujjwal-21-AI/Leetcode-Journey/tree/master/0455-assign-cookies) |
 ## Sorting
 |  |
 | ------- |
@@ -136,6 +139,7 @@ I have created this repo for my leetcode journey. whenever i complete any proble
 | [0268-missing-number](https://github.com/Ujjwal-21-AI/Leetcode-Journey/tree/master/0268-missing-number) |
 | [0295-find-median-from-data-stream](https://github.com/Ujjwal-21-AI/Leetcode-Journey/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/Ujjwal-21-AI/Leetcode-Journey/tree/master/0347-top-k-frequent-elements) |
+| [0455-assign-cookies](https://github.com/Ujjwal-21-AI/Leetcode-Journey/tree/master/0455-assign-cookies) |
 | [0973-k-closest-points-to-origin](https://github.com/Ujjwal-21-AI/Leetcode-Journey/tree/master/0973-k-closest-points-to-origin) |
 ## Bit Manipulation
 |  |
@@ -342,4 +346,8 @@ I have created this repo for my leetcode journey. whenever i complete any proble
 |  |
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Ujjwal-21-AI/Leetcode-Journey/tree/master/0787-cheapest-flights-within-k-stops) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/Ujjwal-21-AI/Leetcode-Journey/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
